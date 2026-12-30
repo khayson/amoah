@@ -1,15 +1,18 @@
-# Amoah Otoo
-Beautiful HTML,CSS and Bootstrap Portfolio
+# Amoah Otoo Portfolio
 
-# Features
-- Fully Responsive
-- Mobile Navigation
-- Animated elements on scroll
-- Smooth scrolling in each section.
-- Sticky Navigation on scrolling
-- and more ..
+A responsive one-page portfolio site for a cyber security professional, built with HTML, CSS and Bootstrap.
 
-# Credit
-- https://fonts.google.com/
-- https://line-awesome.com/
-- https://unsplash.com/
+## Features
+
+- Sections for services, projects, education, testimonials and blog posts
+- Sticky navigation with smooth scrolling
+- Mobile menu
+- Scroll animations with AOS
+
+## View it
+
+There's nothing to install. Clone the repository and open `index.html` in a browser.
+
+## Credits
+
+Fonts from [Google Fonts](https://fonts.google.com/), icons from [Line Awesome](https://icons8.com/line-awesome) and photos from [Unsplash](https://unsplash.com/).
